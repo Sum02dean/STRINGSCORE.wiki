@@ -11,13 +11,11 @@ These are:
 * Pull-down experiments
 * Pull-down experiments transferred
 * Text-mining
+* Textmining transferred 
 * Databases
 * Database transferred
 * Homology
-
-
-* Textmining transferred 
-* Combined_score
+* Combined score
 
 
 
