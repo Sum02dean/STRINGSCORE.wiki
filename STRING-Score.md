@@ -3,7 +3,7 @@ To improve a score which gives the probability that a particular protein pair ar
 The current score is based on a naive Bayes implementation which assumes conditional independence across several "channels".
 
 These are:
-* Gene Fusion
+* Gene fusion
 * Gene neighbourhood
 * Neighborhood transferred 
 * Gene co-expression
