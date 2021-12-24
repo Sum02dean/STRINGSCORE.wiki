@@ -1,6 +1,7 @@
 Task Description:
 To improve a score which gives the probability that a particular protein pair are interacting or not.
-The current score is based on a naive Byes implementation which assumed conditional independence across several "channels".
+The current score is based on a naive Bayes implementation which assumes conditional independence across several "channels".
+
 These are:
 * Gene Fusion
 * Gene neighbourhood
@@ -11,12 +12,11 @@ These are:
 * Pull-down experiments
 * Pull-down experiments transferred
 * Text-mining
-* Textmining transferred 
+* Text-mining transferred 
 * Databases
 * Database transferred
 * Homology
 * Combined score
-
 
 
 Score calibration
