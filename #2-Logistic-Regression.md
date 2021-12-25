@@ -1,4 +1,4 @@
-Since out task is classification we can approximate the functional relationship of inputs:outputs using a non-parametric logistic regression function. 
+Since out task is classification we can approximate the functional relationship of inputs:outputs using a non-parametric logistic regression function. Logistic regression is given by the formula
 
 ![\begin{align*}
 \sum ^{n}_{i=1}\sigma \left( \theta _{i}x_{i}\right) 
