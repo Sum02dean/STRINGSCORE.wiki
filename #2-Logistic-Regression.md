@@ -39,3 +39,10 @@ Why is this useful? It allows analysts to estimate the uncertainty for predictio
 ## Intractability of Bayesian LR
 In order to perform probabilistic (Bayesian) LR it is required to the prior probability by integrating over the set of all possible parameters. Unfortunately taking this integral is intractable due to the difficulty of taking products of sigmoids.
 
+<img src=
+"https://render.githubusercontent.com/render/math?math=\color{white}%5CLarge+%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0AP%5Cleft%28+y%7C+X%2Cw%5Cright%29+%3D%5Cdfrac%7Bp%5Cleft%28+w%7C+X%2Cy%5Cright%29+p%5Cleft%28+y%5Cright%29+%7D%7BP%5Cleft%28+w%7C+X%5Cright%29+%7D%0A%5Cend%7Balign%2A%7D%0A" 
+alt="\begin{align*}
+P\left( y| X,w\right) =\dfrac{p\left( w| X,y\right) p\left( y\right) }{P\left( w| X\right) }
+\end{align*}
+">
+
