@@ -46,4 +46,4 @@ P\left( y| X,w\right) =\dfrac{p\left( w| X,y\right) p\left( y\right) }{P\left( w
 \end{align*}
 ">
 
-Forunately, instead of integrating we can instead perform monte-carlo sampling of the parameter space with probability proportional to the height of the posterior distribution. As the sample size approaches infinity or our search space reaches a stationarity, we can approximate the posterior distribution well. This means that we no longer need to worry about the denominator in our Bayesian LR model. 
+Fortunately, instead of integrating we can instead perform monte-carlo sampling of the parameter space with probability proportional to the height of the posterior distribution. As the sample size approaches infinity we begin to approximate the posterior distribution well. This means that we no longer need to worry about the denominator in our Bayesian LR model. 
