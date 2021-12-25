@@ -37,7 +37,7 @@ The issue with standard logistic regression is the assumption that learned point
 Why is this useful? It allows analysts to estimate the uncertainty for predictions when data is limited, when data is poorly distributed, or when data is corrupted by uncharacteristic noise - in such cases, we can rely more on our informed prior estimates. Therefore, rather than providing an uninformative simple point estimate based on maximum-likelihood estimation (MLE), we can instead generate a predictive distribution which provides intuitive confidence estimations (MLE: mean, uncertainty: S.D). Uncertainty estimation can also inform on strategies for minimizing the observed variance (uncertainty) in the collected data via the implementation of active learning pipelines. 
 
 ## Intractability of Bayesian LR
-In order to perform probabilistic (Bayesian) LR it is required to the prior probability by integrating over the set of all possible parameters. Unfortunately taking this integral is intractable due to the difficulty of taking products of sigmoids.
+In order to perform probabilistic (Bayesian) LR it is required to normalize the prior probability (numerator) by integrating over the set of all possible parameters (denominator). Unfortunately taking this integral is intractable, this is because there are no closed form solution for products of sigmoids which is required for computing the integal.
 
 <img src=
 "https://render.githubusercontent.com/render/math?math=\color{white}%5CLarge+%5Cdisplaystyle+%5Cbegin%7Balign%2A%7D%0AP%5Cleft%28+y%7C+X%2Cw%5Cright%29+%3D%5Cdfrac%7Bp%5Cleft%28+w%7C+X%2Cy%5Cright%29+p%5Cleft%28+y%5Cright%29+%7D%7BP%5Cleft%28+w%7C+X%5Cright%29+%7D%0A%5Cend%7Balign%2A%7D%0A" 
@@ -46,3 +46,4 @@ P\left( y| X,w\right) =\dfrac{p\left( w| X,y\right) p\left( y\right) }{P\left( w
 \end{align*}
 ">
 
+Forunately, instead of integrating we can instead perform monte-carlo sampling of the parameter space with probability proportional to the height of the posterior distribution. As the sample size approaches infinity or our search space reaches a stationarity, we can approximate the posterior distribution well. This means that we no longer need to worry about the denominator in our Bayesian LR model. 
