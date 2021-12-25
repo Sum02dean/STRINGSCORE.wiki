@@ -32,7 +32,7 @@ alt="\begin{align*}
 
 
 ## Bayesian Logistic Regression
-The issue with standard logistic regression is the assumption that the point estimates of learned model parameters, are sufficient to capture the functional associations in data regardless of any prior assumptions. Bayesian LR addresses this caveat by introducing a prior distribution over model parameters based on informed domain knowledge and experience of observed data. 
+The issue with standard logistic regression is the assumption that learned point estimates on parameters are sufficient to capture the functional associations in the data, regardless of any prior assumptions about that data. Bayesian LR addresses this caveat by introducing a prior distribution over model parameters based on informed domain knowledge and experience taken from observed data. By moving away from point estimates on model parameters, and instead thinking about parameters being drawn from probability distributions we are also able to reason about the uncertainty inherent in our predictions by assessing our posterior distribution statistics, namely the variance and mean. 
 
 
 
