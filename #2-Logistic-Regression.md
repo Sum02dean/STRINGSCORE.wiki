@@ -36,4 +36,4 @@ The issue with standard logistic regression is the assumption that learned point
 
 Why is this useful? It allows analysts to estimate the uncertainty for predictions when data is limited, when data is poorly distributed, or when data is corrupted by uncharacteristic noise - in such cases, we can rely more on our informed prior estimates. Therefore, rather than providing an uninformative simple point estimate based on maximum-likelihood estimation (MLE), we can instead generate a predictive distribution which provides intuitive confidence estimations (MLE: mean, uncertainty: S.D). Uncertainty estimation can also inform on strategies for minimizing the observed variance (uncertainty) in the collected data via the implementation of active learning piplines. 
 
-** Intractability of Bayesian LR, approximate inference and MCMC
+## Intractability of Bayesian LR, approximate inference and MCMC
