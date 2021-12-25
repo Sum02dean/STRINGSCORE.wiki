@@ -19,7 +19,7 @@ alt="\begin{align*}
 \end{align*}
 ">
 
-For the case of logistic regression the probability that a given observation belongs to the positive class can be written more generally as shown in the formula below. Here, the exponentiated terms is the sum of the bias term and the dot product between model parameters and input features of the linear regression.
+For the case of logistic regression the probability that a given observation belongs to the positive class can be written more generally as shown in the formula below. Here, the exponentiated terms is the sum of the bias term and the dot product between model parameters and input features of the linear regression (see **here** for a refresher on linear regression).
 
 General LR formula:
 
@@ -32,7 +32,7 @@ alt="\begin{align*}
 
 
 ## Bayesian Logistic Regression
-
+The issue with standard logistic regression is the assumption that the point estimates of learned model parameters, are sufficient to capture the functional associations in data regardless of any prior assumptions. Bayesian LR addresses this caveat by introducing a prior distribution over model parameters based on informed domain knowledge and experience of observed data. 
 
 
 
