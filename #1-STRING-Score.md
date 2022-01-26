@@ -16,15 +16,14 @@ These are:
 * Databases
 * Database transferred
 * Homology
-
-Scoring information:
-http://version10.string-db.org/help/faq/
 * Combined score
 
 
 Score calibration
 Using KEGG pathway we convert prior score information into a posterior score for any given piece of information. 
 
+Scoring information:
+http://version10.string-db.org/help/faq/
 
 
 
