@@ -16,6 +16,9 @@ These are:
 * Databases
 * Database transferred
 * Homology
+
+Scoring information:
+http://version10.string-db.org/help/faq/
 * Combined score
 
 
